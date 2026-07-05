@@ -1,0 +1,15 @@
+# Local working files
+*.backup-*.html
+backups/
+
+# Course content and drafts
+*Lesson*.html
+*Draft*.html
+
+# Local tool metadata
+.codex/
+.agents/
+
+# OS/editor clutter
+.DS_Store
+Thumbs.db
