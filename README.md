@@ -4,8 +4,8 @@ A self-contained, browser-based editor for bilingual e-learning HTML courseware.
 
 ## Open the editor
 
-- Open the GitHub Pages deployment from this repository's **Deployments** section.
-- Or download `courseware-editor.html` and open it in a modern browser.
+- Download `courseware-editor.html` and open it in a modern browser.
+- The included `index.html` is ready for GitHub Pages when publishing from `main` and the repository root is enabled in **Settings > Pages**.
 
 ## Main features
 
