@@ -1,17 +1,25 @@
 # Courseware Editor
 
-Browser-based editor for amending bilingual e-learning HTML courseware.
+A self-contained, browser-based editor for bilingual e-learning HTML courseware.
 
-## How to use
+## Open the editor
 
-1. Open `courseware-editor.html` in a modern browser.
-2. Use **Open course HTML** to load a supported courseware file.
-3. Edit text, narration, colours, layout, and quiz content.
-4. Use **Validate** and preview the course.
-5. Use **Export course HTML** to save the amended course file.
+- Open the GitHub Pages deployment from this repository's **Deployments** section.
+- Or download `courseware-editor.html` and open it in a modern browser.
 
-## Notes
+## Main features
 
-- This repository contains the editor only.
-- Course content, draft lessons, backups, and confidential training material should not be committed here.
-- Review exported course files separately before publishing to any learning platform.
+- English and Chinese course editing and preview
+- Inline text formatting, format painter, element resizing, alignment, duplication, and reordering
+- Narration controls with on-screen text or manual scripts
+- Slide creation, duplication, renaming, reordering, and deletion
+- Reviewer copies, element-level comments, replies, filters, and comment imports
+- Undo and redo history
+- HTML-only and SCORM 1.2 export
+- Project save/load, validation, snapshots, and comparison
+
+## Privacy and limitations
+
+- Editing happens locally in the browser; the repository does not include course content.
+- Keep confidential course files, reviewer copies, backups, and exported packages out of this public repository.
+- Test exported SCORM packages in the target learning-management system before release.
